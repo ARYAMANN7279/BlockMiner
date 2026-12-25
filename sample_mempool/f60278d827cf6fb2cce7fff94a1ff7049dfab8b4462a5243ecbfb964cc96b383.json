@@ -1,0 +1,44 @@
+{
+ "txid": "f60278d827cf6fb2cce7fff94a1ff7049dfab8b4462a5243ecbfb964cc96b383",
+ "version": 2,
+ "locktime": 0,
+ "vin": [
+  {
+   "txid": "51293c7595f8f073e6f583e87d5ab7bea48ec0721210c06a1f6e5967c7aa1ecd",
+   "vout": 0,
+   "prevout": {
+    "scriptpubkey": "512015795579c2c5dd8dc2ca083c54fb287b836a4d994a393453f4a18a47afe1285d",
+    "scriptpubkey_type": "v1_p2tr",
+    "scriptpubkey_address": "bcrt1pz4u427wzchwcmsk2pq79f7eg0wpk5nvefgung5l55x9y0tlp9pwspqph9d",
+    "value": 4400629
+   },
+   "scriptsig": "",
+   "witness": [
+    "b9b1fe634bf74d9124bc3c0a64ef6476b5fa3968cb5ca71ee99bd381aa5f140497dd03550afd720dfa93e115dfd6f6f18c71c021075011940149dd817fad7960"
+   ],
+   "is_coinbase": false,
+   "sequence": 4294967293
+  }
+ ],
+ "vout": [
+  {
+   "scriptpubkey": "00140a8a9039083e4ffd4e150019d86a3d3f58f89085",
+   "scriptpubkey_type": "v0_p2wpkh",
+   "scriptpubkey_address": "bcrt1qp29fqwgg8e8l6ns4qqvas63a8av03yy9g8gsfg",
+   "value": 38967
+  },
+  {
+   "scriptpubkey": "a914c349343de8ef58ebf405462600a455a7853749b887",
+   "scriptpubkey_type": "p2sh",
+   "scriptpubkey_address": "2NB3oSztGDR55QgHd54oaoMiGox5dBfLvVF",
+   "value": 1244780
+  },
+  {
+   "scriptpubkey": "512050cafe5bdd06ac396a9b1febdb30105d55e1c0c5b186a9955f2cb636da122fa6",
+   "scriptpubkey_type": "v1_p2tr",
+   "scriptpubkey_address": "bcrt1p2r90uk7aq6krj65mrl4akvqst427rsx9kxr2n92l9jmrdksj97nqds22u2",
+   "value": 3116105
+  }
+ ],
+ "hex": "02000000000101cd1eaac767596e1f6ac0101272c08ea4beb75a7de883f5e673f0f895753c29510000000000fdffffff0337980000000000001600140a8a9039083e4ffd4e150019d86a3d3f58f890856cfe12000000000017a914c349343de8ef58ebf405462600a455a7853749b887498c2f000000000022512050cafe5bdd06ac396a9b1febdb30105d55e1c0c5b186a9955f2cb636da122fa60140b9b1fe634bf74d9124bc3c0a64ef6476b5fa3968cb5ca71ee99bd381aa5f140497dd03550afd720dfa93e115dfd6f6f18c71c021075011940149dd817fad796000000000"
+}

@@ -1,0 +1,54 @@
+{
+ "txid": "adf06472c4f70e91af93e15c03effa929ca640c0145e9374361d6f545d7b314a",
+ "version": 2,
+ "locktime": 0,
+ "vin": [
+  {
+   "txid": "79b329107eaa1ccbdc0bb0d4e30e317445595e0a031ff87b3a21f311c4638381",
+   "vout": 0,
+   "prevout": {
+    "scriptpubkey": "51202dd7717b54fef72326bb554e3b7976c8312611318b25d0d8963cf9d6790a874e",
+    "scriptpubkey_type": "v1_p2tr",
+    "scriptpubkey_address": "bcrt1p9hthz765lmmjxf4m248rk7tkeqcjvyf33vjapkyk8nuav7g2sa8qlkmp6r",
+    "value": 2922078
+   },
+   "scriptsig": "",
+   "witness": [
+    "711064b93c6a603bd267932b0e1c9ed76278a58f74104894b9aa68500c12769b942d3569488b1b47ef1003ff9c9e443aa3bac1725c6171a18ed3630ee6eb18db"
+   ],
+   "is_coinbase": false,
+   "sequence": 4294967293
+  },
+  {
+   "txid": "af5783ea4ec798e24b57446bedeb996a7c55b04ceb500bd1a3d745bc5e42024b",
+   "vout": 0,
+   "prevout": {
+    "scriptpubkey": "5120c824e3258ba35d2402bca06dc4732fcb24327a020d2df9eda1e4df42d8f353f0",
+    "scriptpubkey_type": "v1_p2tr",
+    "scriptpubkey_address": "bcrt1peqjwxfvt5dwjgq4u5pkugue0evjry7szp5klnmdpun059k8n20cqrtqj32",
+    "value": 3484924
+   },
+   "scriptsig": "",
+   "witness": [
+    "2f7972e91b3a82205e9b2e763f7126194099c71ba84c5969f6967b8d7799f36ed8c05f17a87e7c227910b8694732b980fa15de58cbcfa2aab5c93929b0185b8b"
+   ],
+   "is_coinbase": false,
+   "sequence": 4294967293
+  }
+ ],
+ "vout": [
+  {
+   "scriptpubkey": "00149a74cf817b032909f72dfb117247bbd3cd99a21a",
+   "scriptpubkey_type": "v0_p2wpkh",
+   "scriptpubkey_address": "bcrt1qnf6vlqtmqv5snaedlvghy3am60xengs665gnl3",
+   "value": 663050
+  },
+  {
+   "scriptpubkey": "a91489fdcae4a3bb8d5489f32757ba14772f53573cba87",
+   "scriptpubkey_type": "p2sh",
+   "scriptpubkey_address": "2N5prbP1fGCiKZXWaxdv7rhVVGTkazuWvQP",
+   "value": 5742007
+  }
+ ],
+ "hex": "02000000000102818363c411f3213a7bf81f030a5e594574310ee3d4b00bdccb1caa7e1029b3790000000000fdffffff4b02425ebc45d7a3d10b50eb4cb0557c6a99ebed6b44574be298c74eea8357af0000000000fdffffff020a1e0a00000000001600149a74cf817b032909f72dfb117247bbd3cd99a21ab79d57000000000017a91489fdcae4a3bb8d5489f32757ba14772f53573cba870140711064b93c6a603bd267932b0e1c9ed76278a58f74104894b9aa68500c12769b942d3569488b1b47ef1003ff9c9e443aa3bac1725c6171a18ed3630ee6eb18db01402f7972e91b3a82205e9b2e763f7126194099c71ba84c5969f6967b8d7799f36ed8c05f17a87e7c227910b8694732b980fa15de58cbcfa2aab5c93929b0185b8b00000000"
+}

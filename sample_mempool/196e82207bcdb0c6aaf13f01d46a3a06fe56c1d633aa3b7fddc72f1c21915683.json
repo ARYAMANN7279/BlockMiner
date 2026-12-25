@@ -1,0 +1,45 @@
+{
+ "txid": "196e82207bcdb0c6aaf13f01d46a3a06fe56c1d633aa3b7fddc72f1c21915683",
+ "version": 2,
+ "locktime": 0,
+ "vin": [
+  {
+   "txid": "34df33cec0929db2a0c07c542a7d5f92477e95f1472f76ee86493766fdb0bb2d",
+   "vout": 0,
+   "prevout": {
+    "scriptpubkey": "a91487f4f8884b61ab192125274f972fdaa62fceea4687",
+    "scriptpubkey_type": "p2sh",
+    "scriptpubkey_address": "2N5e6g41YP2L7R8FimzXohdRvhYUGW5fdRD",
+    "value": 2862654
+   },
+   "scriptsig": "1600148f725d2426c84de933dd00e0b931196ff2343857",
+   "witness": [
+    "304402201eb939de80d364a0d489278879b7d4df334ac3b46bbcf800b40ee966b0263af6022055562ed3a4e6db803608400269dd65dbd457685fd6d22a17501c2986ad86ecd201",
+    "0299c407164fc106c864cfbb7a8892d39d4c63da6134d8220429b4fe6bdf47fcc3"
+   ],
+   "is_coinbase": false,
+   "sequence": 4294967293
+  }
+ ],
+ "vout": [
+  {
+   "scriptpubkey": "a9140382dc24f28ba24a6de6f3a75a288b24d5589d4c87",
+   "scriptpubkey_type": "p2sh",
+   "scriptpubkey_address": "2MsZnnAfM9LDGp5nK7GfQv7VPuvdUSEJ7pN",
+   "value": 537977
+  },
+  {
+   "scriptpubkey": "512010c9c3cd835fef5fb6b5e572d7693f3db6b5842f8f452e9cc93c6dd47c56b091",
+   "scriptpubkey_type": "v1_p2tr",
+   "scriptpubkey_address": "bcrt1pzryu8nvrtlh4ld44u4edw6fl8kmttpp03azja8xf83kaglzkkzgsutrzx2",
+   "value": 589239
+  },
+  {
+   "scriptpubkey": "76a9146d51e75a98b1e51bb8831bf2585ec8c823a1782a88ac",
+   "scriptpubkey_type": "p2pkh",
+   "scriptpubkey_address": "mqUz4jY5vcqATiSQECKmQX6qhSc6UowHzc",
+   "value": 1732045
+  }
+ ],
+ "hex": "020000000001012dbbb0fd66374986ee762f47f1957e47925f7d2a547cc0a0b29d92c0ce33df3400000000171600148f725d2426c84de933dd00e0b931196ff2343857fdffffff03793508000000000017a9140382dc24f28ba24a6de6f3a75a288b24d5589d4c87b7fd08000000000022512010c9c3cd835fef5fb6b5e572d7693f3db6b5842f8f452e9cc93c6dd47c56b091cd6d1a00000000001976a9146d51e75a98b1e51bb8831bf2585ec8c823a1782a88ac0247304402201eb939de80d364a0d489278879b7d4df334ac3b46bbcf800b40ee966b0263af6022055562ed3a4e6db803608400269dd65dbd457685fd6d22a17501c2986ad86ecd201210299c407164fc106c864cfbb7a8892d39d4c63da6134d8220429b4fe6bdf47fcc300000000"
+}

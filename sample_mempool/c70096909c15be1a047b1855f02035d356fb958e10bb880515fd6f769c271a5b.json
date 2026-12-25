@@ -1,0 +1,45 @@
+{
+ "txid": "c70096909c15be1a047b1855f02035d356fb958e10bb880515fd6f769c271a5b",
+ "version": 2,
+ "locktime": 0,
+ "vin": [
+  {
+   "txid": "3f833fbc5638be1fad0f1f4594de2c238430a75ec2685dcf9ff597d7ea9dc6b2",
+   "vout": 0,
+   "prevout": {
+    "scriptpubkey": "a914303aa679556e5ca8aab83c8b855cacf68742fd6f87",
+    "scriptpubkey_type": "p2sh",
+    "scriptpubkey_address": "2MweEgauHwZmnFVpjfC8NxkQQdyg7UBaSkD",
+    "value": 3047386
+   },
+   "scriptsig": "160014213b931a943e72af3c72f2a0f90ef351bbb63a4d",
+   "witness": [
+    "3044022019899e7d1350aa797e10a7984b590cc8b2fa50f031664ce6eeabe87f899ffe830220526433eda193aa01dc8c1c5b7cad25c7f3cfe6b6233d660a601978c6c4793b2701",
+    "0254ca71253ef46c65273830f68458363d88ba5680938029be46b8bb26a224084f"
+   ],
+   "is_coinbase": false,
+   "sequence": 4294967293
+  }
+ ],
+ "vout": [
+  {
+   "scriptpubkey": "76a91435d6d28d1db5d7aaae7e92dfebfe007820ad0d5d88ac",
+   "scriptpubkey_type": "p2pkh",
+   "scriptpubkey_address": "mkRdTM7fqExSvW8ae3EpFjRKDKkpQbAWns",
+   "value": 437133
+  },
+  {
+   "scriptpubkey": "00146c4c04d4180ac4eed5dd0169f9e7e1945fe7e544",
+   "scriptpubkey_type": "v0_p2wpkh",
+   "scriptpubkey_address": "bcrt1qd3xqf4qcptzwa4waq95lnelpj3070e2y3vyn3g",
+   "value": 313511
+  },
+  {
+   "scriptpubkey": "a9144b6a9c037539c55f2eabf18abc18810fd1c614b387",
+   "scriptpubkey_type": "p2sh",
+   "scriptpubkey_address": "2Mz7zP2MSaBdZhggH4hs1E3Cv5wSh1KF518",
+   "value": 2296316
+  }
+ ],
+ "hex": "02000000000101b2c69dead797f59fcf5d68c25ea73084232cde94451f0fad1fbe3856bc3f833f0000000017160014213b931a943e72af3c72f2a0f90ef351bbb63a4dfdffffff038dab0600000000001976a91435d6d28d1db5d7aaae7e92dfebfe007820ad0d5d88aca7c80400000000001600146c4c04d4180ac4eed5dd0169f9e7e1945fe7e544fc0923000000000017a9144b6a9c037539c55f2eabf18abc18810fd1c614b38702473044022019899e7d1350aa797e10a7984b590cc8b2fa50f031664ce6eeabe87f899ffe830220526433eda193aa01dc8c1c5b7cad25c7f3cfe6b6233d660a601978c6c4793b2701210254ca71253ef46c65273830f68458363d88ba5680938029be46b8bb26a224084f00000000"
+}

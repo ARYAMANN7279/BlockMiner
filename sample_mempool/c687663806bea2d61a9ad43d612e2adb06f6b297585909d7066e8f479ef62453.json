@@ -1,0 +1,45 @@
+{
+ "txid": "c687663806bea2d61a9ad43d612e2adb06f6b297585909d7066e8f479ef62453",
+ "version": 2,
+ "locktime": 0,
+ "vin": [
+  {
+   "txid": "a7f7c324a99aea037b3ad2199cfe68f03a45b1f325e1b0c7c680837431ab4e03",
+   "vout": 0,
+   "prevout": {
+    "scriptpubkey": "a91441cd300d0cf90372735f1b76d8c9dd4ce19a526a87",
+    "scriptpubkey_type": "p2sh",
+    "scriptpubkey_address": "2MyF9iSiYr8BQHxB523Vj7CVaRNZBPv6Jnz",
+    "value": 2388524
+   },
+   "scriptsig": "160014274f19d4c02aa7fc61a917082305fa19760c690c",
+   "witness": [
+    "304502210097f339395fccae80a29c6292333274e9446325790601bffd6c65b5d604135c0202202b0e23f3075221899ae204229f9d51dbca9a972d47b503c94a1ce6563370820801",
+    "038ba9ee6ea9d7fa331be92cd917b4430751e4d34694ffbe2a7c5e74125466f131"
+   ],
+   "is_coinbase": false,
+   "sequence": 4294967293
+  }
+ ],
+ "vout": [
+  {
+   "scriptpubkey": "76a914d0890916467369e5966593016cf373d99008171688ac",
+   "scriptpubkey_type": "p2pkh",
+   "scriptpubkey_address": "mzXb1M8jEEo3N5cyrhy6VzmvJhvydMwXnS",
+   "value": 166535
+  },
+  {
+   "scriptpubkey": "0014ae3d08373aeabedce855a598b1c7af5b67845f04",
+   "scriptpubkey_type": "v0_p2wpkh",
+   "scriptpubkey_address": "bcrt1q4c7ssde6a2lde6z45kvtr3a0tdncghcy927lxl",
+   "value": 750117
+  },
+  {
+   "scriptpubkey": "a91490c7ba207f78b2958144864479a49ec3417a3d9887",
+   "scriptpubkey_type": "p2sh",
+   "scriptpubkey_address": "2N6SkZBnmD3Kw6p756jFWFDKmtNFS4jimbb",
+   "value": 1468592
+  }
+ ],
+ "hex": "02000000000101034eab31748380c6c7b0e125f3b1453af068fe9c19d23a7b03ea9aa924c3f7a70000000017160014274f19d4c02aa7fc61a917082305fa19760c690cfdffffff03878a0200000000001976a914d0890916467369e5966593016cf373d99008171688ac25720b0000000000160014ae3d08373aeabedce855a598b1c7af5b67845f04b06816000000000017a91490c7ba207f78b2958144864479a49ec3417a3d98870248304502210097f339395fccae80a29c6292333274e9446325790601bffd6c65b5d604135c0202202b0e23f3075221899ae204229f9d51dbca9a972d47b503c94a1ce656337082080121038ba9ee6ea9d7fa331be92cd917b4430751e4d34694ffbe2a7c5e74125466f13100000000"
+}

@@ -1,0 +1,54 @@
+{
+ "txid": "7139a63bcf180252148562f3165fdf47b3ed31ae21eb26b88052698494237f5f",
+ "version": 2,
+ "locktime": 0,
+ "vin": [
+  {
+   "txid": "95545ccf5b9f1c9727ed3c59a3fddfd814fbbd258106d127a23eafd58ee383eb",
+   "vout": 0,
+   "prevout": {
+    "scriptpubkey": "5120f6fec0ec1df4824c4a46ad402cf2b2ace57ed3457f2c231a40999c8bce681664",
+    "scriptpubkey_type": "v1_p2tr",
+    "scriptpubkey_address": "bcrt1p7mlvpmqa7jpycjjx44qzeu4j4njha5690ukzxxjqnxwghnngzejqvw3xz5",
+    "value": 2602095
+   },
+   "scriptsig": "",
+   "witness": [
+    "c91d6781df7077db501c3b6dbf3662ce3495c290b44b10d77298d507f99cf0b326c201fcf367da2ba5e1f4b6314e54157dc307de4b79dfe3775df8f732dbf21a"
+   ],
+   "is_coinbase": false,
+   "sequence": 4294967293
+  },
+  {
+   "txid": "5d411a275eca02c0efe51ea4228c85274d774c906fc9536007704157c9a1f08b",
+   "vout": 0,
+   "prevout": {
+    "scriptpubkey": "5120960a5feacae39d40c0ac8803ce6c5b41e53efc8bbf731fc489064858826ae84c",
+    "scriptpubkey_type": "v1_p2tr",
+    "scriptpubkey_address": "bcrt1pjc99l6k2uww5ps9v3qpuumzmg8jnalythae3l3yfqey93qn2apxqfaqtfk",
+    "value": 1420576
+   },
+   "scriptsig": "",
+   "witness": [
+    "25fede73409b18503d3c17b73f09bb9c99baef0418d0402bdcabd7adef0bb71bac1bfe297a31635ad9918ae64b9dee12823d35aeaa139cb49dba38fe282c5e0f"
+   ],
+   "is_coinbase": false,
+   "sequence": 4294967293
+  }
+ ],
+ "vout": [
+  {
+   "scriptpubkey": "51200cc34564b1479fd9b30121f1f750bef1b5f9e8614eae23d06b5e1b1762801113",
+   "scriptpubkey_type": "v1_p2tr",
+   "scriptpubkey_address": "bcrt1ppnp52e93g70anvcpy8clw5977x6ln6rpf6hz85rttcd3wc5qzyfs2m3vd5",
+   "value": 899915
+  },
+  {
+   "scriptpubkey": "76a91496b10dfb71f85b67731adf6fd344cc97dc440fa088ac",
+   "scriptpubkey_type": "p2pkh",
+   "scriptpubkey_address": "muFjkoJTj4Mb7qorsK482Cn25vYSCvZz1t",
+   "value": 3117634
+  }
+ ],
+ "hex": "02000000000102eb83e38ed5af3ea227d1068125bdfb14d8dffda3593ced27971c9f5bcf5c54950000000000fdffffff8bf0a1c9574170076053c96f904c774d27858c22a41ee5efc002ca5e271a415d0000000000fdffffff024bbb0d00000000002251200cc34564b1479fd9b30121f1f750bef1b5f9e8614eae23d06b5e1b176280111342922f00000000001976a91496b10dfb71f85b67731adf6fd344cc97dc440fa088ac0140c91d6781df7077db501c3b6dbf3662ce3495c290b44b10d77298d507f99cf0b326c201fcf367da2ba5e1f4b6314e54157dc307de4b79dfe3775df8f732dbf21a014025fede73409b18503d3c17b73f09bb9c99baef0418d0402bdcabd7adef0bb71bac1bfe297a31635ad9918ae64b9dee12823d35aeaa139cb49dba38fe282c5e0f00000000"
+}

@@ -1,0 +1,56 @@
+{
+ "txid": "d235c9881b7422c4708ad9c8cdd4fe1a541a7714d721d1593f6cf1a7ee4b306d",
+ "version": 2,
+ "locktime": 0,
+ "vin": [
+  {
+   "txid": "addd8fdb9520595fb5d109b511d81244eb8b2703bae3d16e079f9430a3fc9c5c",
+   "vout": 0,
+   "prevout": {
+    "scriptpubkey": "76a91457c2844ad4e2ce786b9352dc9b55eb0e6d9174db88ac",
+    "scriptpubkey_type": "p2pkh",
+    "scriptpubkey_address": "moWz71FdcE551XnhcUYAxNxXHSSnVqCUPQ",
+    "value": 3657487
+   },
+   "scriptsig": "463043022076bcb08e19852da40673e33ff1b107f67284c56be6fa04a108556257ecaa1618021f1af91d95eb39a1e5eda14ab1a3b8040ce802b2fb65c79946425226afe691150121022134a5007823a2a233f798808533ada510856e4aacc84ad10efc3df24f8e5993",
+   "witness": [],
+   "is_coinbase": false,
+   "sequence": 4294967293
+  },
+  {
+   "txid": "3ea099be8afb25df578946757572cd5cc22760edf4d72fff703423108fd3b989",
+   "vout": 0,
+   "prevout": {
+    "scriptpubkey": "76a9145aafcdf9fe04d6b85c6b61b7dafb5755c058d2ea88ac",
+    "scriptpubkey_type": "p2pkh",
+    "scriptpubkey_address": "monTiSFhtLK5VpHFMPNfMekoEXzYZL6uep",
+    "value": 1309025
+   },
+   "scriptsig": "47304402204a433ddfacddeacb7147c5d6eff828349927c65fadc7cddbb7cb9c119328cb480220030f84d39c0344219d20716ac79dda21c21f74473b83be5ec8901054a22e819e01210261035ec32884582db78e0a31e94a7ae7f3590fb194dc076839f9d4c38a0bf4a5",
+   "witness": [],
+   "is_coinbase": false,
+   "sequence": 4294967293
+  }
+ ],
+ "vout": [
+  {
+   "scriptpubkey": "0014bfd3fc1c4df9e6efb32d76bfc2ed179d8fe865b8",
+   "scriptpubkey_type": "v0_p2wpkh",
+   "scriptpubkey_address": "bcrt1qhlflc8zdl8nwlvedw6lu9mghnk87sedcfgvcu7",
+   "value": 25295
+  },
+  {
+   "scriptpubkey": "a9146d1baddba0aa76905ba918649ffbd25c1ca860cf87",
+   "scriptpubkey_type": "p2sh",
+   "scriptpubkey_address": "2N3C8oNc4tXpNZcrwb8LSPPPa5L169pyZ9t",
+   "value": 969636
+  },
+  {
+   "scriptpubkey": "51202459877cdb3e8696869f86a919399cca0c99affeee6a82dc328c5a9f0842ae1a",
+   "scriptpubkey_type": "v1_p2tr",
+   "scriptpubkey_address": "bcrt1py3vcwlxm86rfdp5ls653jwvuegxfntl7ae4g9hpj33df7zzz4cdqrgsluw",
+   "value": 3959346
+  }
+ ],
+ "hex": "02000000025c9cfca330949f076ed1e3ba03278beb4412d811b509d1b55f592095db8fddad0000000069463043022076bcb08e19852da40673e33ff1b107f67284c56be6fa04a108556257ecaa1618021f1af91d95eb39a1e5eda14ab1a3b8040ce802b2fb65c79946425226afe691150121022134a5007823a2a233f798808533ada510856e4aacc84ad10efc3df24f8e5993fdffffff89b9d38f10233470ff2fd7f4ed6027c25ccd727575468957df25fb8abe99a03e000000006a47304402204a433ddfacddeacb7147c5d6eff828349927c65fadc7cddbb7cb9c119328cb480220030f84d39c0344219d20716ac79dda21c21f74473b83be5ec8901054a22e819e01210261035ec32884582db78e0a31e94a7ae7f3590fb194dc076839f9d4c38a0bf4a5fdffffff03cf62000000000000160014bfd3fc1c4df9e6efb32d76bfc2ed179d8fe865b8a4cb0e000000000017a9146d1baddba0aa76905ba918649ffbd25c1ca860cf87326a3c00000000002251202459877cdb3e8696869f86a919399cca0c99affeee6a82dc328c5a9f0842ae1a00000000"
+}

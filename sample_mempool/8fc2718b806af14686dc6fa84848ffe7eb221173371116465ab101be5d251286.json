@@ -1,0 +1,60 @@
+{
+ "txid": "8fc2718b806af14686dc6fa84848ffe7eb221173371116465ab101be5d251286",
+ "version": 2,
+ "locktime": 0,
+ "vin": [
+  {
+   "txid": "04e348664cc74d43eebbcb7f14245a7a715796d9d04b21b5e3fd66a0eb3bb27b",
+   "vout": 0,
+   "prevout": {
+    "scriptpubkey": "5120143aaa21da24c6a1e34aebaf94a6d07711ff8eb6ba629823a7e23686db97b820",
+    "scriptpubkey_type": "v1_p2tr",
+    "scriptpubkey_address": "bcrt1pzsa25gw6ynr2rc62awheffkswugllr4khf3fsga8ugmgdkuhhqsq020nz5",
+    "value": 1181166
+   },
+   "scriptsig": "",
+   "witness": [
+    "4867904d2dbdf9998d23f9671fa830301e7a52321aa324b342f260d2a40d9d758a12e5e63c47af67c19701153215b103b1f2517a7127d1c59d155b96775ea02c"
+   ],
+   "is_coinbase": false,
+   "sequence": 4294967293
+  },
+  {
+   "txid": "edc3059f6e9b7b98bb2dcfb694c60d161820b769d025d2c86a6a5195924c2ba7",
+   "vout": 0,
+   "prevout": {
+    "scriptpubkey": "51207a3b62bebc27a592fd08f9cb58cc358c6101fe706dad1e9404df37db8ac842d1",
+    "scriptpubkey_type": "v1_p2tr",
+    "scriptpubkey_address": "bcrt1p0gak904uy7je9lggl8943np433ssrlnsdkk3a9qymumahzkggtgsgk2255",
+    "value": 2379388
+   },
+   "scriptsig": "",
+   "witness": [
+    "688c174bae1cbb8a7106c7f7b3dd877e7adbeb2bdd290d675e585968779711607e6cf81fb82e02fa19f67eeafd4ef2fc83b796db62a91347e1e651491bc9ca99"
+   ],
+   "is_coinbase": false,
+   "sequence": 4294967293
+  }
+ ],
+ "vout": [
+  {
+   "scriptpubkey": "51204f381476221d05d4ab4f33263fab3fd33cfbcf570f241123dd9a4c95f327053f",
+   "scriptpubkey_type": "v1_p2tr",
+   "scriptpubkey_address": "bcrt1pfuupga3zr5zaf260xvnrl2el6v70hn6hpujpzg7anfxftue8q5lsrvlljy",
+   "value": 476552
+  },
+  {
+   "scriptpubkey": "76a914839f4640450712106459cd3f19c3ed8de4b775d088ac",
+   "scriptpubkey_type": "p2pkh",
+   "scriptpubkey_address": "msWucmHfYKUoUuuc34kkkYKAjWM1V9F4Hy",
+   "value": 495597
+  },
+  {
+   "scriptpubkey": "00147966b279d84b3104c2ef1acb77e29b73820ab53b",
+   "scriptpubkey_type": "v0_p2wpkh",
+   "scriptpubkey_address": "bcrt1q09nty7wcfvcsfsh0rt9h0c5mwwpq4dfmcwysqd",
+   "value": 2576527
+  }
+ ],
+ "hex": "020000000001027bb23beba066fde3b5214bd0d99657717a5a24147fcbbbee434dc74c6648e3040000000000fdffffffa72b4c9295516a6ac8d225d069b72018160dc694b6cf2dbb987b9b6e9f05c3ed0000000000fdffffff0388450700000000002251204f381476221d05d4ab4f33263fab3fd33cfbcf570f241123dd9a4c95f327053fed8f0700000000001976a914839f4640450712106459cd3f19c3ed8de4b775d088ac8f502700000000001600147966b279d84b3104c2ef1acb77e29b73820ab53b01404867904d2dbdf9998d23f9671fa830301e7a52321aa324b342f260d2a40d9d758a12e5e63c47af67c19701153215b103b1f2517a7127d1c59d155b96775ea02c0140688c174bae1cbb8a7106c7f7b3dd877e7adbeb2bdd290d675e585968779711607e6cf81fb82e02fa19f67eeafd4ef2fc83b796db62a91347e1e651491bc9ca9900000000"
+}

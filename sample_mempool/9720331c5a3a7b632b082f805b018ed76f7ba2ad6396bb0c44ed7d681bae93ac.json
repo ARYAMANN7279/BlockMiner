@@ -1,0 +1,60 @@
+{
+ "txid": "9720331c5a3a7b632b082f805b018ed76f7ba2ad6396bb0c44ed7d681bae93ac",
+ "version": 2,
+ "locktime": 0,
+ "vin": [
+  {
+   "txid": "f197be52d35eab8f7a592ac996db51d94946f38cf65269529c1ba814a15be398",
+   "vout": 0,
+   "prevout": {
+    "scriptpubkey": "5120b08e7f3d3cf7fdf4678398f9b9f107a2044da689e23df3774c3672689355232d",
+    "scriptpubkey_type": "v1_p2tr",
+    "scriptpubkey_address": "bcrt1pkz8870fu7l7lgeurnrumnug85gzymf5fug7lxa6vxeex3y64yvksu8a3l2",
+    "value": 909783
+   },
+   "scriptsig": "",
+   "witness": [
+    "96ee71c4e570606fc82f1c129df7e1332966e817ae4229742846a8208156e19a91e04eaac814a1efdb2528d1b843c4419be238ea15f9830cfdc8e41db0bff6ca"
+   ],
+   "is_coinbase": false,
+   "sequence": 4294967293
+  },
+  {
+   "txid": "fe8a9890f9a510a72e6969722c6ee0d723758e4df25b700d6c920272b18d2bf3",
+   "vout": 0,
+   "prevout": {
+    "scriptpubkey": "512092cdf38ae5f79f4e6afd25f5a482736120affb93fadd869dd7cb94ea77d05f57",
+    "scriptpubkey_type": "v1_p2tr",
+    "scriptpubkey_address": "bcrt1pjtxl8zh97705u6hayh66fqnnvys2l7unltwcd8whew2w5a7stats9magwg",
+    "value": 1441736
+   },
+   "scriptsig": "",
+   "witness": [
+    "2248dc2ce15046e0fe70bf4725cf28e881b96ab816fc5ebde2bcb2410f98aaf69d673a6349e4cc90e248a17df7ddee3c8df60ccf3b3d16b2020dc331350a7d5d"
+   ],
+   "is_coinbase": false,
+   "sequence": 4294967293
+  }
+ ],
+ "vout": [
+  {
+   "scriptpubkey": "a914a74280eab6223ce53c4ab671df75fa8b43ab9a0087",
+   "scriptpubkey_type": "p2sh",
+   "scriptpubkey_address": "2N8VcW4yyHVVpTwqfNrFqjrrDZGDnWSFr7P",
+   "value": 558745
+  },
+  {
+   "scriptpubkey": "512060b21e285de055b90af5b06c4fab0ace9a29af4a8f643923e87cf66ed4b9eb6e",
+   "scriptpubkey_type": "v1_p2tr",
+   "scriptpubkey_address": "bcrt1pvzepu2zaup2mjzh4kpkyl2c2e6dznt623ajrjglg0nmxa49eadhqjrct2y",
+   "value": 47886
+  },
+  {
+   "scriptpubkey": "76a914e42bf0732cbbdcfbf09c92739ff3ef22d3063dc888ac",
+   "scriptpubkey_type": "p2pkh",
+   "scriptpubkey_address": "n2KQzk8hYJeJppzz47G6EZqUvQPPRixJfS",
+   "value": 1744370
+  }
+ ],
+ "hex": "0200000000010298e35ba114a81b9c526952f68cf34649d951db96c92a597a8fab5ed352be97f10000000000fdfffffff32b8db17202926c0d705bf24d8e7523d7e06e2c7269692ea710a5f990988afe0000000000fdffffff03998608000000000017a914a74280eab6223ce53c4ab671df75fa8b43ab9a00870ebb00000000000022512060b21e285de055b90af5b06c4fab0ace9a29af4a8f643923e87cf66ed4b9eb6ef29d1a00000000001976a914e42bf0732cbbdcfbf09c92739ff3ef22d3063dc888ac014096ee71c4e570606fc82f1c129df7e1332966e817ae4229742846a8208156e19a91e04eaac814a1efdb2528d1b843c4419be238ea15f9830cfdc8e41db0bff6ca01402248dc2ce15046e0fe70bf4725cf28e881b96ab816fc5ebde2bcb2410f98aaf69d673a6349e4cc90e248a17df7ddee3c8df60ccf3b3d16b2020dc331350a7d5d00000000"
+}
