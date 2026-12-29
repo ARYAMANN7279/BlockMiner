@@ -1,0 +1,7 @@
+Test data, fetched read-only on 23 Dec 2026 by scripts/fetch_vectors.py. Do not edit by hand.
+
+sighash.json                     https://raw.githubusercontent.com/bitcoin/bitcoin/master/src/test/data/sighash.json
+bip-0143.mediawiki               https://raw.githubusercontent.com/bitcoin/bips/master/bip-0143.mediawiki
+bip341-wallet-test-vectors.json  https://raw.githubusercontent.com/bitcoin/bips/master/bip-0341/wallet-test-vectors.json
+mainnet_headers.json             mempool.space API (source string inside the file)
+mainnet_blocks.json, block_*.hex mempool.space /api/block/<hash>/raw and /api/block/<hash>

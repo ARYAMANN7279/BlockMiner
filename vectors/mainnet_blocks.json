@@ -1,0 +1,41 @@
+{
+ "source": "mempool.space /api/block/<hash>/raw and /api/block/<hash>, fetched 23 Dec 2026",
+ "blocks": [
+  {
+   "height": 170,
+   "hash": "00000000d1145790a8694403d4063f323d499e655c83426834d4ce2f8dd4a2ee",
+   "merkle_root": "7dac2c5666815c17a3b36427de37bb9d2e2c5ccec3f8633eb91a4205cb4c10ff",
+   "tx_count": 2,
+   "size": 490,
+   "weight": 1960,
+   "file": "block_170.hex"
+  },
+  {
+   "height": 100000,
+   "hash": "000000000003ba27aa200b1cecaad478d2b00432346c3f1f3986da1afd33e506",
+   "merkle_root": "f3e94742aca4b5ef85488dc37c06c3282295ffec960994b2c0d5ac2a25a95766",
+   "tx_count": 4,
+   "size": 957,
+   "weight": 3828,
+   "file": "block_100000.hex"
+  },
+  {
+   "height": 100014,
+   "hash": "000000000000b731f2eef9e8c63173adfb07e41bd53eb0ef0a6b720d6cb6dea4",
+   "merkle_root": "8772d9d0fdf8c1303c7b1167e3c73b095fd970e33c799c6563d98b2e96c5167f",
+   "tx_count": 7,
+   "size": 2546,
+   "weight": 10184,
+   "file": "block_100014.hex"
+  },
+  {
+   "height": 699998,
+   "hash": "00000000000000000007a60f43d15d097bd369dd8c6c53f12b32f649f979e85e",
+   "merkle_root": "8ee88403f0854f03ea55cd491c8c5d641559bdb074ae829c42bfa2a6b9afd1f5",
+   "tx_count": 213,
+   "size": 98524,
+   "weight": 281506,
+   "file": "block_699998.hex"
+  }
+ ]
+}
